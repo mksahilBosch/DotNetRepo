@@ -3,14 +3,13 @@ using Microsoft.AspNetCore.Mvc;
 namespace DotNetRepo.Controllers
 {
     [ApiController]
-    [Route("[controller]")]
+    [Route("api/[controller]")]
     public class StatusController : ControllerBase
     {
-        [HttpGet]
-        [Route("status")]
+        [HttpGet("GetStatus")]
         public IActionResult GetStatus()
         {
-            return Ok(new { service = "up" });
+            return Ok("Hello World");
         }
     }
 }
